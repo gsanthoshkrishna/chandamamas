@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Computer Sales & Service Business</title>
+  <style>
+.main-row {
+  display: flex;
+  height: 100vh;
+}
+
+.vertical-scroll {
+  height: 700px; /* height of the visible area */
+  width: 200px;  /* width of the container */
+  overflow: hidden;
+  position: relative;
+  justify-content: center;
+}
+
+.scroll-content {
+  display: flex;
+  flex-direction: column;
+  animation: scrollUp 15s linear infinite;
+  animation-delay: 0s;
+  animation-fill-mode: forwards;
+}
+
+.scroll-content img {
+  width: 100%;
+  margin-bottom: 10px;
+  object-fit: cover;
+}
+
+@keyframes scrollUp {
+  0% {
+    transform: translateY(100%);
+  }
+  100% {
+    transform: translateY(-100%);
+  }
+}
+
+
+.left-section, .middle-section, .right-section {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.left-section {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.middle-section {
+  flex: 2; /* You can adjust width ratio */
+}
+
+.right-section {
+  flex: 1;
+  background: url('./menu-bg.png') no-repeat center center fixed;
+}
+
+.photo {
+  width: 180px;
+  margin: 16px 0;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.12);
+}
+    body, html {
+      margin: 0;
+      height: 100%;
+      font-family: Arial, sans-serif;
+      background: #4e5c57 url('./chandamamas-bg.png') no-repeat center center fixed;
+      background-size: contain;
+      
+    }
+.menu-container {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: url('menu-bg.png') no-repeat center top;
+  background-size: contain; /* Adjust to cover or contain */
+  padding: 40px 0 0 0; /* Add padding to position content inside */
+}
+
+.menu {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.menu li {
+  margin-bottom: 40px;
+  position: relative;
+  text-align: center;
+}
+
+/* Rope image - adjust the URL to your rope graphic */
+.menu li::before {
+  content: '';
+  display: block;
+  width: 100px;
+  height: 30px;
+  margin: 0 auto;
+  position: absolute;
+  top: -40px;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 2;
+}
+
+/* Wood plate effect for each link */
+.menu li a {
+  display: block;
+  padding: 18px 24px;
+  min-width: 150px;
+  background: url('wood-texture.jpg') center/cover;
+  border-radius: 8px;
+  color: #241402;
+  font-size: 1.2em;
+  font-weight: 700;
+  text-decoration: none;
+  box-shadow: 2px 2px 10px rgba(0,0,0,0.18);
+  position: relative;
+  z-index: 1;
+  transition: box-shadow 0.2s, color 0.2s;
+}
+
+/* Optional hover effect */
+.menu li a:hover {
+  color: #977c45;
+  box-shadow: 4px 4px 16px rgba(0,0,0,0.25);
+}
+
+
+  </style>
+</head>
+<body>
+<div class="main-row">
+  <div class="vertical-scroll">
+  <div class="scroll-content">
+    <img src="photo1.jpg" alt="Photo 1" class="photo">
+    <img src="photo2.jpg" alt="Photo 2" class="photo">
+	<img src="photo3.jpg" alt="Photo 3" class="photo">
+    <img src="photo4.jpg" alt="Photo 4" class="photo">
+	<img src="photo5.jpg" alt="Photo 5" class="photo">
+    <img src="photo6.jpg" alt="Photo 6" class="photo">
+	
+  </div>
+  </div>
+  <div class="middle-section"></div>
+  
+
+<div class="menu-container" >
+  <ul class="menu">
+    <li><a href="#">Kids Wear</a></li>
+    <li><a href="#">Sarees</a></li>
+    <li><a href="#">Decorative</a></li>
+    <li><a href="/newjobcard">Shirts/T-Shirts</a></li>
+    
+  </ul>
+</div>
+
+</div>
+
+
+</body>
+</html>

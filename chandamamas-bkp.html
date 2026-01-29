@@ -1,0 +1,207 @@
+<link rel="stylesheet" href="style.css" />
+
+<section class="hero">
+  <div class="hero-content">
+    <h1>Hand‑Painted & Custom Eco Crafts</h1>
+    <p>Made‑to‑order T‑shirts, wall art, and decor with planet‑first materials and artisan care.</p>
+    <div class="cta-row">
+      <a class="btn primary" href="/collections/all">Shop Now</a>
+      <a class="btn outline" href="/pages/custom">Request Customization</a>
+    </div>
+    <ul class="trust-ribbon">
+      <li>Made‑to‑order</li>
+      <li>Eco packaging</li>
+      <li>Secure checkout</li>
+      <li>Fast support</li>
+    </ul>
+  </div>
+</section>
+
+<section class="shop-by-category">
+  <h2>Shop by Category</h2>
+  <div class="tiles">
+    <a class="tile" href="/collections/custom-tshirts">
+      <img src="/images/cat-tshirts.jpg" alt="Custom T‑Shirts" loading="lazy"/>
+      <span>Custom T‑Shirts</span>
+    </a>
+    <a class="tile" href="/collections/wall-hangings">
+      <img src="/images/cat-wall.jpg" alt="Wall Hangings" loading="lazy"/>
+      <span>Wall Hangings</span>
+    </a>
+    <a class="tile" href="/collections/eco-decor">
+      <img src="/images/cat-decor.jpg" alt="Eco Craft Decor" loading="lazy"/>
+      <span>Eco Craft Decor</span>
+    </a>
+  </div>
+</section>
+
+<section class="shop-by-price">
+  <h2>Shop by Price</h2>
+  <div class="price-bands">
+    <a class="band" href="/collections/under-1000">Up to ₹1000</a>
+    <a class="band" href="/collections/1000-2000">₹1000–₹2000</a>
+    <a class="band" href="/collections/2000-plus">₹2000+</a>
+  </div>
+</section>
+
+<!-- New: Custom T‑Shirts scroll gallery -->
+<section class="custom-tshirts" aria-labelledby="custom-tshirts-title">
+  <div class="section-head">
+    <h2 id="custom-tshirts-title">Custom T‑Shirts</h2>
+    <div class="ts-controls" aria-label="Gallery controls">
+      <button class="ts-btn" id="ts-prev" aria-label="Previous shirts">&#10094;</button>
+      <button class="ts-btn" id="ts-next" aria-label="Next shirts">&#10095;</button>
+    </div>
+  </div>
+
+  <div class="ts-scroller" role="region" aria-roledescription="carousel" aria-label="Custom T‑Shirts gallery" tabindex="0">
+    <figure class="ts-card" aria-roledescription="slide">
+      <img src="https://picsum.photos/id/1067/640/640" alt="Minimal logo tee in black" loading="lazy" width="640" height="640">
+      <figcaption>Minimal Logo Tee</figcaption>
+    </figure>
+    <figure class="ts-card" aria-roledescription="slide">
+      <img src="https://picsum.photos/id/122/640/640" alt="Vintage wash graphic tee" loading="lazy" width="640" height="640">
+      <figcaption>Vintage Graphic</figcaption>
+    </figure>
+    <figure class="ts-card" aria-roledescription="slide">
+      <img src="https://picsum.photos/id/188/640/640" alt="Custom team jersey style tee" loading="lazy" width="640" height="640">
+      <figcaption>Team Jersey</figcaption>
+    </figure>
+    <figure class="ts-card" aria-roledescription="slide">
+      <img src="https://picsum.photos/id/249/640/640" alt="Typography print tee in white" loading="lazy" width="640" height="640">
+      <figcaption>Type Print</figcaption>
+    </figure>
+    <figure class="ts-card" aria-roledescription="slide">
+      <img src="https://picsum.photos/id/257/640/640" alt="Pocket tee with monogram" loading="lazy" width="640" height="640">
+      <figcaption>Monogram Pocket</figcaption>
+    </figure>
+    <figure class="ts-card" aria-roledescription="slide">
+      <img src="https://picsum.photos/id/259/640/640" alt="Oversized streetwear tee" loading="lazy" width="640" height="640">
+      <figcaption>Oversized Street</figcaption>
+    </figure>
+    <figure class="ts-card" aria-roledescription="slide">
+      <img src="https://picsum.photos/id/283/640/640" alt="Color block athletic tee" loading="lazy" width="640" height="640">
+      <figcaption>Color Block</figcaption>
+    </figure>
+    <figure class="ts-card" aria-roledescription="slide">
+      <img src="https://picsum.photos/id/288/640/640" alt="Illustration art tee" loading="lazy" width="640" height="640">
+      <figcaption>Art Illustration</figcaption>
+    </figure>
+    <figure class="ts-card" aria-roledescription="slide">
+      <img src="https://picsum.photos/id/299/640/640" alt="Retro band tee" loading="lazy" width="640" height="640">
+      <figcaption>Retro Band</figcaption>
+    </figure>
+  </div>
+</section>
+
+<style>
+body {
+  background-image: url('chandamamas-bg.png');
+  background-size: cover;
+  background-position: center center;
+  background-repeat: no-repeat;
+}
+
+/* Section header row */
+.custom-tshirts .section-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: .75rem;
+  margin-top: 2rem;
+  margin-bottom: .5rem;
+}
+
+/* Controls */
+.ts-controls {
+  display: flex;
+  gap: .5rem;
+}
+.ts-btn {
+  border: 1px solid #ddd;
+  background: #fff;
+  padding: .4rem .7rem;
+  border-radius: 6px;
+  cursor: pointer;
+}
+.ts-btn:focus-visible {
+  outline: 2px solid #333;
+  outline-offset: 2px;
+}
+
+/* Scrollable row with CSS scroll snap */
+.ts-scroller {
+  display: grid;
+  grid-auto-flow: column;
+  grid-auto-columns: 80%;
+  gap: 1rem;
+
+  overflow-x: auto;
+  overscroll-behavior-x: contain;
+  scroll-snap-type: x mandatory;
+  scroll-behavior: smooth;
+  -webkit-overflow-scrolling: touch;
+  padding: .25rem .25rem .5rem;
+  scrollbar-width: thin;
+}
+
+/* Individual cards */
+.ts-card {
+  scroll-snap-align: start;
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 6px 16px rgba(0,0,0,.08);
+  overflow: hidden;
+  border: 1px solid #eee;
+}
+.ts-card img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 1/1;
+  object-fit: cover;
+}
+.ts-card figcaption {
+  padding: .75rem .9rem;
+  font-size: .95rem;
+}
+
+/* Wider screens show more cards per view */
+@media (min-width: 540px) {
+  .ts-scroller { grid-auto-columns: 55%; }
+}
+@media (min-width: 768px) {
+  .ts-scroller { grid-auto-columns: 40%; }
+}
+@media (min-width: 1024px) {
+  .ts-scroller { grid-auto-columns: 28%; }
+}
+</style>
+
+<script>
+/* Optional button controls: scroll by one card width */
+(function () {
+  const scroller = document.querySelector('.ts-scroller');
+  const prev = document.getElementById('ts-prev');
+  const next = document.getElementById('ts-next');
+
+  if (!scroller || !prev || !next) return;
+
+  function scrollByCard(dir = 1) {
+    const card = scroller.querySelector('.ts-card');
+    if (!card) return;
+    const gap = parseFloat(getComputedStyle(scroller).gap) || 0;
+    const delta = (card.getBoundingClientRect().width + gap) * dir;
+    scroller.scrollBy({ left: delta, behavior: 'smooth' });
+  }
+
+  prev.addEventListener('click', () => scrollByCard(-1));
+  next.addEventListener('click', () => scrollByCard(1));
+
+  // Keyboard support on the region
+  scroller.addEventListener('keydown', (e) => {
+    if (e.key === 'ArrowLeft') { e.preventDefault(); scrollByCard(-1); }
+    if (e.key === 'ArrowRight') { e.preventDefault(); scrollByCard(1); }
+  });
+})();
+</script>
